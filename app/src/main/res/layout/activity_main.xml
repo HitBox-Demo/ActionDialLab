@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Enter Phone Number"
+    android:textSize="18sp" />
+
+    <EditText
+    android:id="@+id/etPhone"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="e.g. 0123456789"
+    android:inputType="phone"
+    android:layout_marginTop="12dp" />
+
+    <Button
+    android:id="@+id/btnDial"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Open Dialer"
+    android:layout_marginTop="20dp" />
+
+    <Button
+    android:id="@+id/btnPolice"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Police" />
+
+    <Button
+    android:id="@+id/btnAmbulance"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Ambulance" />
+
+    <Button
+    android:id="@+id/btnFire"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Fire Department" />
+
+
+
+</LinearLayout>
